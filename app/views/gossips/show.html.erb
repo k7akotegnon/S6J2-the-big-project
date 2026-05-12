@@ -1,0 +1,11 @@
+<div class="card p-4">
+  <h1><%= @gossip.title %></h1>
+  <p class="text-muted">
+    Écrit par : <%= link_to @gossip.user.first_name, user_path(@gossip.user.id) %> 
+    dans la ville de <%= @gossip.user.city.name %>
+  </p>
+  <hr>
+  <p><%= @gossip.content %></p>
+  <hr>
+  <%= link_to "Retour à l'accueil", root_path, class: "btn btn-secondary" %>
+</div>

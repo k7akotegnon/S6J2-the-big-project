@@ -1,0 +1,8 @@
+<div class="card p-4">
+  <h1>Profil de <%= @user.first_name %> <%= @user.last_name %></h1>
+  <p><strong>Âge :</strong> <%= @user.age %> ans</p>
+  <p><strong>Email :</strong> <%= @user.email %></p>
+  <p><strong>Ville :</strong> <%= @user.city.name %> (<%= @user.city.zip_code %>)</p>
+  <hr>
+  <p><strong>Description :</strong> <%= @user.description %></p>
+</div>
